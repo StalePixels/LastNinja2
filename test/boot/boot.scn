@@ -1,0 +1,9 @@
+# LASTNINJA is the full path of this project.
+# The start-up: the NEX finds the original beside it and shows the loading screen.
+put $LASTNINJA/build/release/LastNinja2.nex /ninja/LastNinja2.nex
+put $LASTNINJA/original/LNINJA2.TAP /ninja/LNINJA2.TAP
+autostart .cd "/ninja"
+autostart .nexload LastNinja2.nex
+no-network
+layer2 18 end
+seconds 19

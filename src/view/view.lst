@@ -1,0 +1,12 @@
+view.c
+room.c
+figure.c
+panel.c
+text.c
+looks.c
+shared.c
+small.c
+blit.asm
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_hide_all.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_copy.c
